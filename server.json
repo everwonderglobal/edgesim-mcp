@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.edgesim/mcp",
   "title": "EdgeSIM — Global Travel eSIM Commerce",
-  "description": "Search, compare, dynamically quote (15-min locked Stripe coupons), order (B2B prepaid or instant checkout), and auto-refund travel eSIMs across 150+ destinations.",
+  "description": "Search, compare, quote, order & refund travel eSIMs across 153+ destinations.",
   "version": "1.0.1",
   "websiteUrl": "https://edgesim.io",
   "icons": [
