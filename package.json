@@ -1,12 +1,12 @@
 {
   "name": "@edgesim.io/mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Official Model Context Protocol (MCP) stdio-to-Streamable-HTTP bridge for EdgeSIM (https://edgesim.io) — Autonomous Global Travel eSIM Commerce across 153+ countries.",
   "mcpName": "io.edgesim/mcp",
   "type": "module",
   "main": "src/bridge.js",
   "bin": {
-    "edgesim-mcp": "./bin/edgesim-mcp.js"
+    "edgesim-mcp": "bin/edgesim-mcp.js"
   },
   "files": [
     "bin/",

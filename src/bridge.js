@@ -16,7 +16,7 @@ export async function forwardJsonRpc({
     "Content-Type": "application/json",
     Accept: "application/json, text/event-stream",
     "MCP-Protocol-Version": MCP_PROTOCOL_VERSION,
-    "User-Agent": "@edgesim.io/mcp/1.0.0",
+    "User-Agent": "@edgesim.io/mcp/1.0.1",
   };
   if (apiKey) {
     headers.Authorization = `Bearer ${apiKey}`;
