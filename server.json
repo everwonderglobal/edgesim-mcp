@@ -1,0 +1,49 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.edgesim/mcp",
+  "title": "EdgeSIM — Global Travel eSIM Commerce",
+  "description": "Search, compare, dynamically quote (15-min locked Stripe coupons), order (B2B prepaid or instant checkout), and auto-refund travel eSIMs across 150+ destinations.",
+  "version": "1.0.0",
+  "websiteUrl": "https://edgesim.io",
+  "icons": [
+    {
+      "src": "https://edgesim.io/brand/edgesim-icon.png",
+      "mimeType": "image/png",
+      "sizes": ["256x256"]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/everwonderglobal/edgesim-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://edgesim.io/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@edgesim.io/mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "EDGESIM_B2B_API_KEY",
+          "description": "Optional B2B prepaid wallet API key required only for headless create_esim_order calls.",
+          "isRequired": false,
+          "isSecret": true
+        },
+        {
+          "name": "EDGESIM_MCP_URL",
+          "description": "Optional override for the EdgeSIM Streamable HTTP MCP endpoint (defaults to https://edgesim.io/mcp).",
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}

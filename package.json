@@ -1,0 +1,45 @@
+{
+  "name": "@edgesim.io/mcp",
+  "version": "1.0.0",
+  "description": "Official Model Context Protocol (MCP) stdio-to-Streamable-HTTP bridge for EdgeSIM (https://edgesim.io) — Autonomous Global Travel eSIM Commerce across 153+ countries.",
+  "mcpName": "io.edgesim/mcp",
+  "type": "module",
+  "main": "src/bridge.js",
+  "bin": {
+    "edgesim-mcp": "./bin/edgesim-mcp.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "server.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "esim",
+    "travel-esim",
+    "edgesim",
+    "ai-commerce",
+    "ucp",
+    "acp",
+    "stripe"
+  ],
+  "author": "EverWonder Global Limited",
+  "license": "MIT",
+  "homepage": "https://edgesim.io",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/everwonderglobal/edgesim-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/everwonderglobal/edgesim-mcp/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
